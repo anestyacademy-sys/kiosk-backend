@@ -18,7 +18,7 @@ app.use('/api', routes);
 
 // quick test route, we will remove it later
 app.get('/api/health', (req, res)=>{
-    res.json({ ok: true });
+    res.json({ okkkk: true });
 })
 
 
